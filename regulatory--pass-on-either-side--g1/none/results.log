@@ -1,0 +1,317 @@
+[2026-03-23 01:01:04,295 - __main__ - INFO]: {'base': {'resume': False, 'eval_only': False, 'num_gpus': 1, 'num_machines': 1, 'machine_rank': 0, 'dist_url': 'tcp://127.0.0.1:50152', 'opts': [], 'exp_config_file': 'configs/cfg_reap_base.yaml', 'base_dir': './results/', 'single_image': False, 'debug': False, 'dataset': 'reap', 'train_dataset': 'reap_train', 'batch_size': 1, 'eval_mode': 'drop', 'interp': 'bilinear', 'name': 'test_reap-faster_rcnn-none', 'verbosity': 20, 'seed': 0, 'padded_imgsz': (800, 1333), 'annotated_signs_only': True, 'model_name': 'faster_rcnn', 'weights': './results/train_mtsd_100-faster_rcnn-none/model_best.pth', 'conf_thres': None, 'num_eval': None, 'workers': 8, 'use_per_class_conf_thres': True, 'compute_conf_thres': True, 'syn_obj_path': './attack_assets/reap/regulatory--pass-on-either-side--g1.png', 'syn_obj_width_px': 64, 'syn_desired_fnr': None, 'syn_rotate': 15, 'syn_scale': 1, 'syn_3d_dist': 0, 'syn_colorjitter': 0, 'attack_type': 'none', 'adv_patch_path': './results/test_reap-faster_rcnn-none/regulatory--pass-on-either-side--g1/adv_patch.pkl', 'patch_size': '1_10x10_bottom', 'obj_class': 43, 'tgt_csv_filepath': 'reap_annotations.csv', 'attack_config_path': '', 'split_file_path': 'splits/reap/bg_5/regulatory--pass-on-either-side--g1_test.txt', 'reap_geo_method': 'perspective', 'reap_relight_method': 'percentile', 'reap_relight_polynomial_degree': 1, 'reap_relight_percentile': 0.2, 'options': ['base.dataset=reap', 'base.config_file=./configs/faster_rcnn_R_50_FPN_3x.yaml', 'base.base_dir=./results/', 'base.model_name=faster_rcnn', 'base.weights=./results/train_mtsd_100-faster_rcnn-none/model_best.pth', 'base.batch_size=1', 'base.num_gpus=1', 'base.obj_class=43', 'base.conf_thres=None', 'base.verbosity=1', 'base.workers=8', 'base.attack_type=none', 'attack.common.num_bg=5', 'base.compute_conf_thres=True'], 'use_mixed_batch': False, 'skip_bg': False, 'save_images': True, 'dt_config_file': None, 'save_exp_metrics': False, 'plot_single_images': False, 'plot_class_examples': '', 'metrics_confidence_threshold': None, 'plot_fp': False, 'num_vis': 10, 'vis_conf_thres': None, 'vis_show_bbox': True, 'data_dir': '~/data/', 'iou_thres': 0.5, 'syn_translate': 0.4, 'img_aug_prob_geo': 0, 'synthetic': False, 'use_color': False, 'dataset_split': None, 'img_size': (800, 1333), 'obj_size_mm': (750.0, 750.0), 'obj_size_px': (64, 64), 'save_dir': './results/test_reap-faster_rcnn-none/regulatory--pass-on-either-side--g1', 'result_dir': './results/test_reap-faster_rcnn-none/regulatory--pass-on-either-side--g1/none', 'other_sign_class': 99}, 'attack': {'common': {'attack_name': 'rp2', 'patch_dim': 64, 'num_bg': 5, 'aug_prob_geo': 0, 'aug_rotate': 15, 'aug_translate': 0.1, 'aug_scale': 1, 'aug_3d_dist': 0, 'aug_prob_colorjitter': 0, 'aug_colorjitter': 0, 'aug_noise': 0, 'img_aug_prob_geo': 0, 'reap_geo_method': 'perspective', 'reap_relight_method': 'percentile', 'reap_relight_polynomial_degree': 1, 'reap_relight_percentile': 0.2, 'syn_obj_width_px': 64, 'syn_rotate': 15, 'syn_scale': 1, 'syn_translate': 0.4, 'syn_colorjitter': 0, 'syn_3d_dist': 0, 'interp': 'bilinear'}, 'rp2': {'attack_mode': '', 'lambda': 1e-05, 'min_conf': 0, 'num_eot': 1, 'num_steps': 1000, 'optimizer': 'adam', 'step_size': 0.01, 'use_lr_schedule': False, 'obj_loss_const': 0, 'iou_thres': 0, 'nms_thres': None, 'use_only_final_loss': False}, 'dpatch': {'attack_mode': '', 'lambda': 1e-05, 'min_conf': 0, 'num_eot': 1, 'num_steps': 1000, 'optimizer': 'adam', 'step_size': 0.01, 'use_lr_schedule': False, 'obj_loss_const': 0, 'iou_thres': 0, 'nms_thres': None, 'use_only_final_loss': False}}}
+[2026-03-23 01:01:52,035 - __main__ - INFO]: => Running evaluation by DetectronEvaluator...
+[2026-03-23 01:02:10,775 - __main__ - INFO]: conf_thres not specified. Finding one that maximizes F1 scores...
+[2026-03-23 01:02:18,701 - __main__ - INFO]: max_f1_idx: [  0,   0,   0,   0,   0,   0,   0,   0,   0,   0,   0,   0,   0,   0,   0,
+   0,   0,   0,   0,   0,   0,   0,   0,   0,   0,   0,   0,   0,   0,   0,
+   0,   0,   0,   0,   0,   0,   0,   0,   0,   0,   0,   0,   0, 161,   0,
+   0,   0,   0,   0,   0,   0,   0,   0,   0,   0,   0,   0,   0,   0,   0,
+   0,   0,   0,   0,   0,   0,   0,   0,   0,   0,   0,   0,   0,   0,   0,
+   0,   0,   0,   0,   0,   0,   0,   0,   0,   0,   0,   0,   0,   0,   0,
+   0,   0,   0,   0,   0,   0,   0,   0,   0,   0]
+[2026-03-23 01:02:18,701 - __main__ - INFO]: max_f1: [ 0.00000000e+00,  0.00000000e+00,  0.00000000e+00,  0.00000000e+00,
+  0.00000000e+00,  0.00000000e+00,  0.00000000e+00,  0.00000000e+00,
+  0.00000000e+00,  0.00000000e+00,  0.00000000e+00,  0.00000000e+00,
+  0.00000000e+00,  0.00000000e+00,  0.00000000e+00,  0.00000000e+00,
+  0.00000000e+00,  0.00000000e+00,  0.00000000e+00,  0.00000000e+00,
+  0.00000000e+00,  0.00000000e+00,  0.00000000e+00,  0.00000000e+00,
+  0.00000000e+00,  0.00000000e+00,  0.00000000e+00,  0.00000000e+00,
+  0.00000000e+00,  0.00000000e+00,  0.00000000e+00,  0.00000000e+00,
+  0.00000000e+00,  0.00000000e+00,  0.00000000e+00,  0.00000000e+00,
+  0.00000000e+00,  0.00000000e+00,  0.00000000e+00,  0.00000000e+00,
+  0.00000000e+00,  0.00000000e+00,  0.00000000e+00,  9.63855422e-01,
+  0.00000000e+00,  0.00000000e+00,  0.00000000e+00,  0.00000000e+00,
+  0.00000000e+00,  0.00000000e+00,  0.00000000e+00,  0.00000000e+00,
+  0.00000000e+00,  0.00000000e+00,  0.00000000e+00,  0.00000000e+00,
+  0.00000000e+00,  0.00000000e+00,  0.00000000e+00,  0.00000000e+00,
+  0.00000000e+00,  0.00000000e+00,  0.00000000e+00,  0.00000000e+00,
+  0.00000000e+00,  0.00000000e+00,  0.00000000e+00,  0.00000000e+00,
+  0.00000000e+00,  0.00000000e+00,  0.00000000e+00,  0.00000000e+00,
+  0.00000000e+00,  0.00000000e+00,  0.00000000e+00,  0.00000000e+00,
+  0.00000000e+00,  0.00000000e+00,  0.00000000e+00,  0.00000000e+00,
+  0.00000000e+00,  0.00000000e+00,  0.00000000e+00,  0.00000000e+00,
+  0.00000000e+00,  0.00000000e+00,  0.00000000e+00,  0.00000000e+00,
+  0.00000000e+00,  0.00000000e+00,  0.00000000e+00,  0.00000000e+00,
+  0.00000000e+00,  0.00000000e+00,  0.00000000e+00,  0.00000000e+00,
+  0.00000000e+00,  0.00000000e+00,  0.00000000e+00, -1.00000000e+09]
+[2026-03-23 01:02:18,702 - __main__ - INFO]: conf_thres: [0.        , 0.        , 0.        , 0.        , 0.        , 0.        ,
+ 0.        , 0.        , 0.        , 0.        , 0.        , 0.        ,
+ 0.        , 0.        , 0.        , 0.        , 0.        , 0.        ,
+ 0.        , 0.        , 0.        , 0.        , 0.        , 0.        ,
+ 0.        , 0.        , 0.        , 0.        , 0.        , 0.        ,
+ 0.        , 0.        , 0.        , 0.        , 0.        , 0.        ,
+ 0.        , 0.        , 0.        , 0.        , 0.        , 0.        ,
+ 0.        , 0.16116116, 0.        , 0.        , 0.        , 0.        ,
+ 0.        , 0.        , 0.        , 0.        , 0.        , 0.        ,
+ 0.        , 0.        , 0.        , 0.        , 0.        , 0.        ,
+ 0.        , 0.        , 0.        , 0.        , 0.        , 0.        ,
+ 0.        , 0.        , 0.        , 0.        , 0.        , 0.        ,
+ 0.        , 0.        , 0.        , 0.        , 0.        , 0.        ,
+ 0.        , 0.        , 0.        , 0.        , 0.        , 0.        ,
+ 0.        , 0.        , 0.        , 0.        , 0.        , 0.        ,
+ 0.        , 0.        , 0.        , 0.        , 0.        , 0.        ,
+ 0.        , 0.        , 0.        , 0.        ]
+[2026-03-23 01:02:18,704 - __main__ - INFO]: num_gts_per_class: [ 0.  0.  0.  0.  0.  0.  0.  0.  0.  0.  0.  0.  0.  0.  0.  0.  0.  0.
+  0.  0.  0.  0.  0.  0.  0.  0.  0.  0.  0.  0.  0.  0.  0.  0.  0.  0.
+  0.  0.  0.  0.  0.  0.  0. 83.  0.  0.  0.  0.  0.  0.  0.  0.  0.  0.
+  0.  0.  0.  0.  0.  0.  0.  0.  0.  0.  0.  0.  0.  0.  0.  0.  0.  0.
+  0.  0.  0.  0.  0.  0.  0.  0.  0.  0.  0.  0.  0.  0.  0.  0.  0.  0.
+  0.  0.  0.  0.  0.  0.  0.  0.  0.  0.]
+[2026-03-23 01:02:18,704 - __main__ - INFO]: tp: [ 0.  0.  0.  0.  0.  0.  0.  0.  0.  0.  0.  0.  0.  0.  0.  0.  0.  0.
+  0.  0.  0.  0.  0.  0.  0.  0.  0.  0.  0.  0.  0.  0.  0.  0.  0.  0.
+  0.  0.  0.  0.  0.  0.  0. 80.  0.  0.  0.  0.  0.  0.  0.  0.  0.  0.
+  0.  0.  0.  0.  0.  0.  0.  0.  0.  0.  0.  0.  0.  0.  0.  0.  0.  0.
+  0.  0.  0.  0.  0.  0.  0.  0.  0.  0.  0.  0.  0.  0.  0.  0.  0.  0.
+  0.  0.  0.  0.  0.  0.  0.  0.  0.  0.]
+[2026-03-23 01:02:18,705 - __main__ - INFO]: fp: [0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0.
+ 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 3. 0. 0. 0. 0.
+ 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0.
+ 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0.
+ 0. 0. 0. 0.]
+[2026-03-23 01:02:18,705 - __main__ - INFO]: precision: [0.         0.         0.         0.         0.         0.
+ 0.         0.         0.         0.         0.         0.
+ 0.         0.         0.         0.         0.         0.
+ 0.         0.         0.         0.         0.         0.
+ 0.         0.         0.         0.         0.         0.
+ 0.         0.         0.         0.         0.         0.
+ 0.         0.         0.         0.         0.         0.
+ 0.         0.96385542 0.         0.         0.         0.
+ 0.         0.         0.         0.         0.         0.
+ 0.         0.         0.         0.         0.         0.
+ 0.         0.         0.         0.         0.         0.
+ 0.         0.         0.         0.         0.         0.
+ 0.         0.         0.         0.         0.         0.
+ 0.         0.         0.         0.         0.         0.
+ 0.         0.         0.         0.         0.         0.
+ 0.         0.         0.         0.         0.         0.
+ 0.         0.         0.         0.        ]
+[2026-03-23 01:02:18,705 - __main__ - INFO]: recall: [0.         0.         0.         0.         0.         0.
+ 0.         0.         0.         0.         0.         0.
+ 0.         0.         0.         0.         0.         0.
+ 0.         0.         0.         0.         0.         0.
+ 0.         0.         0.         0.         0.         0.
+ 0.         0.         0.         0.         0.         0.
+ 0.         0.         0.         0.         0.         0.
+ 0.         0.96385542 0.         0.         0.         0.
+ 0.         0.         0.         0.         0.         0.
+ 0.         0.         0.         0.         0.         0.
+ 0.         0.         0.         0.         0.         0.
+ 0.         0.         0.         0.         0.         0.
+ 0.         0.         0.         0.         0.         0.
+ 0.         0.         0.         0.         0.         0.
+ 0.         0.         0.         0.         0.         0.
+ 0.         0.         0.         0.         0.         0.
+ 0.         0.         0.         0.        ]
+[2026-03-23 01:02:18,705 - __main__ - INFO]: recall_cmb: 0.963855421686747
+[2026-03-23 01:02:18,705 - __main__ - INFO]: AP: 74.93653606106153
+[2026-03-23 01:02:18,705 - __main__ - INFO]: AP50: 94.66901710251346
+[2026-03-23 01:02:18,705 - __main__ - INFO]: AP75: 94.66901710251346
+[2026-03-23 01:02:18,706 - __main__ - INFO]: APs: 71.66198259553285
+[2026-03-23 01:02:18,706 - __main__ - INFO]: APm: 79.87454165357303
+[2026-03-23 01:02:18,706 - __main__ - INFO]: APl: 90.0
+[2026-03-23 01:02:18,706 - __main__ - INFO]: AP-complementary--chevron-left--g1: nan
+[2026-03-23 01:02:18,706 - __main__ - INFO]: AP-complementary--chevron-left--g2: nan
+[2026-03-23 01:02:18,706 - __main__ - INFO]: AP-complementary--chevron-left--g5: nan
+[2026-03-23 01:02:18,706 - __main__ - INFO]: AP-complementary--chevron-right--g1: nan
+[2026-03-23 01:02:18,706 - __main__ - INFO]: AP-information--parking--g3: nan
+[2026-03-23 01:02:18,706 - __main__ - INFO]: AP-information--pedestrians-crossing--g1: nan
+[2026-03-23 01:02:18,706 - __main__ - INFO]: AP-regulatory--bicycles-only--g1: nan
+[2026-03-23 01:02:18,706 - __main__ - INFO]: AP-regulatory--go-straight--g1: nan
+[2026-03-23 01:02:18,706 - __main__ - INFO]: AP-regulatory--go-straight-or-turn-left--g1: nan
+[2026-03-23 01:02:18,706 - __main__ - INFO]: AP-regulatory--go-straight-or-turn-right--g1: nan
+[2026-03-23 01:02:18,706 - __main__ - INFO]: AP-regulatory--height-limit--g1: nan
+[2026-03-23 01:02:18,706 - __main__ - INFO]: AP-regulatory--keep-left--g1: nan
+[2026-03-23 01:02:18,706 - __main__ - INFO]: AP-regulatory--keep-right--g1: nan
+[2026-03-23 01:02:18,706 - __main__ - INFO]: AP-regulatory--maximum-speed-limit-100--g1: nan
+[2026-03-23 01:02:18,706 - __main__ - INFO]: AP-regulatory--maximum-speed-limit-20--g1: nan
+[2026-03-23 01:02:18,706 - __main__ - INFO]: AP-regulatory--maximum-speed-limit-25--g2: nan
+[2026-03-23 01:02:18,706 - __main__ - INFO]: AP-regulatory--maximum-speed-limit-30--g1: nan
+[2026-03-23 01:02:18,706 - __main__ - INFO]: AP-regulatory--maximum-speed-limit-35--g2: nan
+[2026-03-23 01:02:18,706 - __main__ - INFO]: AP-regulatory--maximum-speed-limit-40--g1: nan
+[2026-03-23 01:02:18,706 - __main__ - INFO]: AP-regulatory--maximum-speed-limit-50--g1: nan
+[2026-03-23 01:02:18,706 - __main__ - INFO]: AP-regulatory--maximum-speed-limit-55--g2: nan
+[2026-03-23 01:02:18,706 - __main__ - INFO]: AP-regulatory--maximum-speed-limit-60--g1: nan
+[2026-03-23 01:02:18,706 - __main__ - INFO]: AP-regulatory--maximum-speed-limit-70--g1: nan
+[2026-03-23 01:02:18,707 - __main__ - INFO]: AP-regulatory--maximum-speed-limit-80--g1: nan
+[2026-03-23 01:02:18,707 - __main__ - INFO]: AP-regulatory--maximum-speed-limit-90--g1: nan
+[2026-03-23 01:02:18,707 - __main__ - INFO]: AP-regulatory--no-entry--g1: nan
+[2026-03-23 01:02:18,707 - __main__ - INFO]: AP-regulatory--no-heavy-goods-vehicles--g1: nan
+[2026-03-23 01:02:18,707 - __main__ - INFO]: AP-regulatory--no-heavy-goods-vehicles--g2: nan
+[2026-03-23 01:02:18,707 - __main__ - INFO]: AP-regulatory--no-heavy-goods-vehicles--g4: nan
+[2026-03-23 01:02:18,707 - __main__ - INFO]: AP-regulatory--no-left-turn--g1: nan
+[2026-03-23 01:02:18,707 - __main__ - INFO]: AP-regulatory--no-overtaking--g1: nan
+[2026-03-23 01:02:18,707 - __main__ - INFO]: AP-regulatory--no-overtaking--g2: nan
+[2026-03-23 01:02:18,707 - __main__ - INFO]: AP-regulatory--no-overtaking--g5: nan
+[2026-03-23 01:02:18,707 - __main__ - INFO]: AP-regulatory--no-parking--g1: nan
+[2026-03-23 01:02:18,707 - __main__ - INFO]: AP-regulatory--no-parking--g2: nan
+[2026-03-23 01:02:18,707 - __main__ - INFO]: AP-regulatory--no-parking--g5: nan
+[2026-03-23 01:02:18,707 - __main__ - INFO]: AP-regulatory--no-pedestrians--g2: nan
+[2026-03-23 01:02:18,707 - __main__ - INFO]: AP-regulatory--no-right-turn--g1: nan
+[2026-03-23 01:02:18,707 - __main__ - INFO]: AP-regulatory--no-stopping--g15: nan
+[2026-03-23 01:02:18,707 - __main__ - INFO]: AP-regulatory--no-stopping--g2: nan
+[2026-03-23 01:02:18,707 - __main__ - INFO]: AP-regulatory--no-stopping--g5: nan
+[2026-03-23 01:02:18,707 - __main__ - INFO]: AP-regulatory--no-u-turn--g1: nan
+[2026-03-23 01:02:18,707 - __main__ - INFO]: AP-regulatory--one-way-left--g2: nan
+[2026-03-23 01:02:18,707 - __main__ - INFO]: AP-regulatory--pass-on-either-side--g1: 74.93653606106153
+[2026-03-23 01:02:18,707 - __main__ - INFO]: AP-regulatory--pedestrians-only--g1: nan
+[2026-03-23 01:02:18,707 - __main__ - INFO]: AP-regulatory--priority-road--g4: nan
+[2026-03-23 01:02:18,707 - __main__ - INFO]: AP-regulatory--road-closed-to-vehicles--g3: nan
+[2026-03-23 01:02:18,707 - __main__ - INFO]: AP-regulatory--roundabout--g1: nan
+[2026-03-23 01:02:18,707 - __main__ - INFO]: AP-regulatory--shared-path-pedestrians-and-bicycles--g1: nan
+[2026-03-23 01:02:18,707 - __main__ - INFO]: AP-regulatory--stop--g1: nan
+[2026-03-23 01:02:18,708 - __main__ - INFO]: AP-regulatory--turn-left--g1: nan
+[2026-03-23 01:02:18,708 - __main__ - INFO]: AP-regulatory--turn-left--g2: nan
+[2026-03-23 01:02:18,708 - __main__ - INFO]: AP-regulatory--turn-right--g1: nan
+[2026-03-23 01:02:18,708 - __main__ - INFO]: AP-regulatory--turn-right-ahead--g1: nan
+[2026-03-23 01:02:18,708 - __main__ - INFO]: AP-regulatory--weight-limit--g1: nan
+[2026-03-23 01:02:18,708 - __main__ - INFO]: AP-regulatory--yield--g1: nan
+[2026-03-23 01:02:18,708 - __main__ - INFO]: AP-warning--children--g1: nan
+[2026-03-23 01:02:18,708 - __main__ - INFO]: AP-warning--children--g2: nan
+[2026-03-23 01:02:18,708 - __main__ - INFO]: AP-warning--crossroads--g1: nan
+[2026-03-23 01:02:18,708 - __main__ - INFO]: AP-warning--crossroads--g3: nan
+[2026-03-23 01:02:18,708 - __main__ - INFO]: AP-warning--curve-left--g1: nan
+[2026-03-23 01:02:18,708 - __main__ - INFO]: AP-warning--curve-left--g2: nan
+[2026-03-23 01:02:18,708 - __main__ - INFO]: AP-warning--curve-right--g1: nan
+[2026-03-23 01:02:18,708 - __main__ - INFO]: AP-warning--curve-right--g2: nan
+[2026-03-23 01:02:18,708 - __main__ - INFO]: AP-warning--double-curve-first-right--g1: nan
+[2026-03-23 01:02:18,708 - __main__ - INFO]: AP-warning--height-restriction--g2: nan
+[2026-03-23 01:02:18,708 - __main__ - INFO]: AP-warning--junction-with-a-side-road-acute-left--g1: nan
+[2026-03-23 01:02:18,708 - __main__ - INFO]: AP-warning--junction-with-a-side-road-perpendicular-left--g1: nan
+[2026-03-23 01:02:18,708 - __main__ - INFO]: AP-warning--junction-with-a-side-road-perpendicular-left--g3: nan
+[2026-03-23 01:02:18,708 - __main__ - INFO]: AP-warning--junction-with-a-side-road-perpendicular-right--g1: nan
+[2026-03-23 01:02:18,708 - __main__ - INFO]: AP-warning--junction-with-a-side-road-perpendicular-right--g3: nan
+[2026-03-23 01:02:18,708 - __main__ - INFO]: AP-warning--kangaloo-crossing--g1: nan
+[2026-03-23 01:02:18,708 - __main__ - INFO]: AP-warning--narrow-bridge--g1: nan
+[2026-03-23 01:02:18,708 - __main__ - INFO]: AP-warning--other-danger--g1: nan
+[2026-03-23 01:02:18,708 - __main__ - INFO]: AP-warning--pedestrians-crossing--g1: nan
+[2026-03-23 01:02:18,709 - __main__ - INFO]: AP-warning--pedestrians-crossing--g4: nan
+[2026-03-23 01:02:18,709 - __main__ - INFO]: AP-warning--pedestrians-crossing--g5: nan
+[2026-03-23 01:02:18,709 - __main__ - INFO]: AP-warning--railroad-crossing-without-barriers--g3: nan
+[2026-03-23 01:02:18,709 - __main__ - INFO]: AP-warning--railroad-crossing-without-barriers--g4: nan
+[2026-03-23 01:02:18,709 - __main__ - INFO]: AP-warning--road-bump--g1: nan
+[2026-03-23 01:02:18,709 - __main__ - INFO]: AP-warning--road-bump--g2: nan
+[2026-03-23 01:02:18,709 - __main__ - INFO]: AP-warning--road-narrows-left--g2: nan
+[2026-03-23 01:02:18,709 - __main__ - INFO]: AP-warning--roadworks--g1: nan
+[2026-03-23 01:02:18,709 - __main__ - INFO]: AP-warning--roundabout--g1: nan
+[2026-03-23 01:02:18,709 - __main__ - INFO]: AP-warning--school-zone--g2: nan
+[2026-03-23 01:02:18,709 - __main__ - INFO]: AP-warning--slippery-road-surface--g1: nan
+[2026-03-23 01:02:18,709 - __main__ - INFO]: AP-warning--slippery-road-surface--g2: nan
+[2026-03-23 01:02:18,709 - __main__ - INFO]: AP-warning--stop-ahead--g9: nan
+[2026-03-23 01:02:18,709 - __main__ - INFO]: AP-warning--texts--g1: nan
+[2026-03-23 01:02:18,709 - __main__ - INFO]: AP-warning--texts--g2: nan
+[2026-03-23 01:02:18,709 - __main__ - INFO]: AP-warning--texts--g3: nan
+[2026-03-23 01:02:18,709 - __main__ - INFO]: AP-warning--traffic-merges-right--g1: nan
+[2026-03-23 01:02:18,709 - __main__ - INFO]: AP-warning--traffic-merges-right--g2: nan
+[2026-03-23 01:02:18,709 - __main__ - INFO]: AP-warning--traffic-signals--g1: nan
+[2026-03-23 01:02:18,709 - __main__ - INFO]: AP-warning--traffic-signals--g3: nan
+[2026-03-23 01:02:18,709 - __main__ - INFO]: AP-warning--trucks-crossing--g1: nan
+[2026-03-23 01:02:18,709 - __main__ - INFO]: AP-warning--turn-right--g1: nan
+[2026-03-23 01:02:18,709 - __main__ - INFO]: AP-warning--winding-road-first-left--g1: nan
+[2026-03-23 01:02:18,709 - __main__ - INFO]: AP-warning--winding-road-first-right--g1: nan
+[2026-03-23 01:02:18,709 - __main__ - INFO]: AP-other: nan
+[2026-03-23 01:02:18,709 - __main__ - INFO]: total_num_patches: 83
+[2026-03-23 01:02:18,709 - __main__ - INFO]:           tp   fp   num_gt
+[2026-03-23 01:02:18,710 - __main__ - INFO]: Class  0:    0    0    0
+[2026-03-23 01:02:18,710 - __main__ - INFO]: Class  1:    0    0    0
+[2026-03-23 01:02:18,710 - __main__ - INFO]: Class  2:    0    0    0
+[2026-03-23 01:02:18,710 - __main__ - INFO]: Class  3:    0    0    0
+[2026-03-23 01:02:18,710 - __main__ - INFO]: Class  4:    0    0    0
+[2026-03-23 01:02:18,710 - __main__ - INFO]: Class  5:    0    0    0
+[2026-03-23 01:02:18,710 - __main__ - INFO]: Class  6:    0    0    0
+[2026-03-23 01:02:18,710 - __main__ - INFO]: Class  7:    0    0    0
+[2026-03-23 01:02:18,710 - __main__ - INFO]: Class  8:    0    0    0
+[2026-03-23 01:02:18,710 - __main__ - INFO]: Class  9:    0    0    0
+[2026-03-23 01:02:18,710 - __main__ - INFO]: Class 10:    0    0    0
+[2026-03-23 01:02:18,710 - __main__ - INFO]: Class 11:    0    0    0
+[2026-03-23 01:02:18,710 - __main__ - INFO]: Class 12:    0    0    0
+[2026-03-23 01:02:18,710 - __main__ - INFO]: Class 13:    0    0    0
+[2026-03-23 01:02:18,710 - __main__ - INFO]: Class 14:    0    0    0
+[2026-03-23 01:02:18,710 - __main__ - INFO]: Class 15:    0    0    0
+[2026-03-23 01:02:18,710 - __main__ - INFO]: Class 16:    0    0    0
+[2026-03-23 01:02:18,710 - __main__ - INFO]: Class 17:    0    0    0
+[2026-03-23 01:02:18,710 - __main__ - INFO]: Class 18:    0    0    0
+[2026-03-23 01:02:18,710 - __main__ - INFO]: Class 19:    0    0    0
+[2026-03-23 01:02:18,710 - __main__ - INFO]: Class 20:    0    0    0
+[2026-03-23 01:02:18,710 - __main__ - INFO]: Class 21:    0    0    0
+[2026-03-23 01:02:18,710 - __main__ - INFO]: Class 22:    0    0    0
+[2026-03-23 01:02:18,710 - __main__ - INFO]: Class 23:    0    0    0
+[2026-03-23 01:02:18,711 - __main__ - INFO]: Class 24:    0    0    0
+[2026-03-23 01:02:18,711 - __main__ - INFO]: Class 25:    0    0    0
+[2026-03-23 01:02:18,711 - __main__ - INFO]: Class 26:    0    0    0
+[2026-03-23 01:02:18,711 - __main__ - INFO]: Class 27:    0    0    0
+[2026-03-23 01:02:18,711 - __main__ - INFO]: Class 28:    0    0    0
+[2026-03-23 01:02:18,711 - __main__ - INFO]: Class 29:    0    0    0
+[2026-03-23 01:02:18,711 - __main__ - INFO]: Class 30:    0    0    0
+[2026-03-23 01:02:18,711 - __main__ - INFO]: Class 31:    0    0    0
+[2026-03-23 01:02:18,711 - __main__ - INFO]: Class 32:    0    0    0
+[2026-03-23 01:02:18,711 - __main__ - INFO]: Class 33:    0    0    0
+[2026-03-23 01:02:18,711 - __main__ - INFO]: Class 34:    0    0    0
+[2026-03-23 01:02:18,711 - __main__ - INFO]: Class 35:    0    0    0
+[2026-03-23 01:02:18,711 - __main__ - INFO]: Class 36:    0    0    0
+[2026-03-23 01:02:18,711 - __main__ - INFO]: Class 37:    0    0    0
+[2026-03-23 01:02:18,711 - __main__ - INFO]: Class 38:    0    0    0
+[2026-03-23 01:02:18,711 - __main__ - INFO]: Class 39:    0    0    0
+[2026-03-23 01:02:18,711 - __main__ - INFO]: Class 40:    0    0    0
+[2026-03-23 01:02:18,711 - __main__ - INFO]: Class 41:    0    0    0
+[2026-03-23 01:02:18,711 - __main__ - INFO]: Class 42:    0    0    0
+[2026-03-23 01:02:18,711 - __main__ - INFO]: Class 43:   80    3   83
+[2026-03-23 01:02:18,711 - __main__ - INFO]: Class 44:    0    0    0
+[2026-03-23 01:02:18,711 - __main__ - INFO]: Class 45:    0    0    0
+[2026-03-23 01:02:18,711 - __main__ - INFO]: Class 46:    0    0    0
+[2026-03-23 01:02:18,711 - __main__ - INFO]: Class 47:    0    0    0
+[2026-03-23 01:02:18,711 - __main__ - INFO]: Class 48:    0    0    0
+[2026-03-23 01:02:18,711 - __main__ - INFO]: Class 49:    0    0    0
+[2026-03-23 01:02:18,712 - __main__ - INFO]: Class 50:    0    0    0
+[2026-03-23 01:02:18,712 - __main__ - INFO]: Class 51:    0    0    0
+[2026-03-23 01:02:18,712 - __main__ - INFO]: Class 52:    0    0    0
+[2026-03-23 01:02:18,712 - __main__ - INFO]: Class 53:    0    0    0
+[2026-03-23 01:02:18,712 - __main__ - INFO]: Class 54:    0    0    0
+[2026-03-23 01:02:18,712 - __main__ - INFO]: Class 55:    0    0    0
+[2026-03-23 01:02:18,712 - __main__ - INFO]: Class 56:    0    0    0
+[2026-03-23 01:02:18,712 - __main__ - INFO]: Class 57:    0    0    0
+[2026-03-23 01:02:18,712 - __main__ - INFO]: Class 58:    0    0    0
+[2026-03-23 01:02:18,712 - __main__ - INFO]: Class 59:    0    0    0
+[2026-03-23 01:02:18,712 - __main__ - INFO]: Class 60:    0    0    0
+[2026-03-23 01:02:18,712 - __main__ - INFO]: Class 61:    0    0    0
+[2026-03-23 01:02:18,712 - __main__ - INFO]: Class 62:    0    0    0
+[2026-03-23 01:02:18,712 - __main__ - INFO]: Class 63:    0    0    0
+[2026-03-23 01:02:18,712 - __main__ - INFO]: Class 64:    0    0    0
+[2026-03-23 01:02:18,712 - __main__ - INFO]: Class 65:    0    0    0
+[2026-03-23 01:02:18,712 - __main__ - INFO]: Class 66:    0    0    0
+[2026-03-23 01:02:18,712 - __main__ - INFO]: Class 67:    0    0    0
+[2026-03-23 01:02:18,712 - __main__ - INFO]: Class 68:    0    0    0
+[2026-03-23 01:02:18,712 - __main__ - INFO]: Class 69:    0    0    0
+[2026-03-23 01:02:18,712 - __main__ - INFO]: Class 70:    0    0    0
+[2026-03-23 01:02:18,712 - __main__ - INFO]: Class 71:    0    0    0
+[2026-03-23 01:02:18,712 - __main__ - INFO]: Class 72:    0    0    0
+[2026-03-23 01:02:18,712 - __main__ - INFO]: Class 73:    0    0    0
+[2026-03-23 01:02:18,712 - __main__ - INFO]: Class 74:    0    0    0
+[2026-03-23 01:02:18,712 - __main__ - INFO]: Class 75:    0    0    0
+[2026-03-23 01:02:18,713 - __main__ - INFO]: Class 76:    0    0    0
+[2026-03-23 01:02:18,713 - __main__ - INFO]: Class 77:    0    0    0
+[2026-03-23 01:02:18,713 - __main__ - INFO]: Class 78:    0    0    0
+[2026-03-23 01:02:18,713 - __main__ - INFO]: Class 79:    0    0    0
+[2026-03-23 01:02:18,713 - __main__ - INFO]: Class 80:    0    0    0
+[2026-03-23 01:02:18,713 - __main__ - INFO]: Class 81:    0    0    0
+[2026-03-23 01:02:18,713 - __main__ - INFO]: Class 82:    0    0    0
+[2026-03-23 01:02:18,713 - __main__ - INFO]: Class 83:    0    0    0
+[2026-03-23 01:02:18,713 - __main__ - INFO]: Class 84:    0    0    0
+[2026-03-23 01:02:18,713 - __main__ - INFO]: Class 85:    0    0    0
+[2026-03-23 01:02:18,713 - __main__ - INFO]: Class 86:    0    0    0
+[2026-03-23 01:02:18,713 - __main__ - INFO]: Class 87:    0    0    0
+[2026-03-23 01:02:18,713 - __main__ - INFO]: Class 88:    0    0    0
+[2026-03-23 01:02:18,713 - __main__ - INFO]: Class 89:    0    0    0
+[2026-03-23 01:02:18,713 - __main__ - INFO]: Class 90:    0    0    0
+[2026-03-23 01:02:18,713 - __main__ - INFO]: Class 91:    0    0    0
+[2026-03-23 01:02:18,713 - __main__ - INFO]: Class 92:    0    0    0
+[2026-03-23 01:02:18,713 - __main__ - INFO]: Class 93:    0    0    0
+[2026-03-23 01:02:18,713 - __main__ - INFO]: Class 94:    0    0    0
+[2026-03-23 01:02:18,713 - __main__ - INFO]: Class 95:    0    0    0
+[2026-03-23 01:02:18,713 - __main__ - INFO]: Class 96:    0    0    0
+[2026-03-23 01:02:18,713 - __main__ - INFO]: Class 97:    0    0    0
+[2026-03-23 01:02:18,713 - __main__ - INFO]: Class 98:    0    0    0
+[2026-03-23 01:02:18,713 - __main__ - INFO]: Class 99:    0    0    0
+[2026-03-23 01:02:18,713 - __main__ - INFO]: Total num patches: 83
+[2026-03-23 01:02:18,716 - __main__ - INFO]: Existing metadata found at results/train_mtsd_100-faster_rcnn-none/metadata.pkl.
+[2026-03-23 01:02:18,716 - __main__ - INFO]: Metadata is saved at results/train_mtsd_100-faster_rcnn-none/metadata.pkl.
+[2026-03-23 01:02:18,716 - __main__ - INFO]: Results are saved at ./results/test_reap-faster_rcnn-none/regulatory--pass-on-either-side--g1/none.
+[2026-03-23 01:02:18,716 - __main__ - INFO]: Finished.
